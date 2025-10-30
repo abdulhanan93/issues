@@ -1,5 +1,5 @@
 import "./globals.css";
-
+import Link from "next/link";
 
 export const metadata = {
   title: "Local Problem Solver",
@@ -26,7 +26,7 @@ export default function RootLayout({
           </nav>
         </header>
 
-        <main className="flex-grow container mx-auto p-6">{children}</main>
+        <main className="grow container mx-auto p-6">{children}</main>
 
         <footer className="bg-blue-700 text-white text-center py-3 mt-6">
           © {new Date().getFullYear()} Local Problem Solver

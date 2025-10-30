@@ -13,10 +13,10 @@ export default function ReportPage() {
       setSubmitted(true);
       setTimeout(() => setSubmitted(false), 2000);
       setIssue("");
-    }
+    }   
   };
 
-  const images = ["/pothole.jpg", "/garbage.jpg", "/light.jpg", "/water.jpg"];
+  const images = ["/pathol2.avif", "/garbadge.jpg", "/streetlight.jpg", "/water.jpg"];
 
   return (
     <section>

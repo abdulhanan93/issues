@@ -1,7 +1,7 @@
 import Image from "next/image";
 
 export default function Contact() {
-  const images = ["/team1.jpg", "/team2.jpg", "/team3.jpg", "/team4.jpg"];
+  const images = ["/member1.jpg", "/member3.jpg", "/dr ali.jpg", "/member2.jpg"];
 
   return (
     <section>

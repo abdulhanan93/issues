@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 export default function Home() {
-  const images = ["/city1.jpg", "/city2.jpg", "/city3.jpg", "/city4.jpg"];
+  const images = ["/city1.avif", "/city2.avif", "/city3.avif", "/city4.avif"];
 
   return (
     <section>

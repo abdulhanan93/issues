@@ -1,7 +1,7 @@
 import Image from "next/image";
 
 export default function MyReports() {
-  const images = ["/clean1.jpg", "/clean2.jpg", "/clean3.jpg", "/clean4.jpg"];
+  const images = ["/pothol.jpg", "/clean.jpg", "/light.jpg", "/water.jpg"];
 
   return (
     <section>
